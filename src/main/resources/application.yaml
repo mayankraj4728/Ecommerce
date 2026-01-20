@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce_db
+
+razorpay:
+  key-id: rzp_test_S65FeP4SBAC3Ga
+  key-secret: fv967XIaGF8tNtJS9Vxmfs63
